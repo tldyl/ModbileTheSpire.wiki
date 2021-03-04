@@ -120,6 +120,13 @@ pom.xml模板：
 
 错误日志文件位于手机内部存储(或sd卡)根目录下的SpireCrashLog.txt文件中。
 
+## 将打好的jar包转换为安卓可识别的格式
+需要使用一个工具：dex2jar
+
+请自行百度并下载
+
+将jar包拖放至`d2j-jar2dex.bat`上，稍等片刻就会生成转换完成的jar包。
+
 ## 样例工程
 
 更多使用样例可以查看我的样例工程[AndroidTestMod](https://github.com/tldyl/AndroidTestMod)
