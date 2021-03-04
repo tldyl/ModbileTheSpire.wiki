@@ -123,9 +123,9 @@ pom.xml模板：
 ## 将打好的jar包转换为安卓可识别的格式
 需要使用一个工具：dex2jar
 
-请自行百度并下载
+请自行搜索并下载
 
-将jar包拖放至`d2j-jar2dex.bat`上，稍等片刻就会生成转换完成的jar包。
+将jar包拖放至`d2j-jar2dex.bat`上，稍等片刻就会生成转换完成的dex文件，将这个dex文件重命名为classes.dex后放入原来的jar包中，并删除jar包中存放class文件的包即可。
 
 ## 样例工程
 
