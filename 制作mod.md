@@ -125,7 +125,14 @@ pom.xml模板：
 
 请自行搜索并下载
 
-将jar包拖放至`d2j-jar2dex.bat`上，稍等片刻就会生成转换完成的dex文件，将这个dex文件重命名为classes.dex后放入原来的jar包中，并删除jar包中存放class文件的包即可。
+转换步骤：
+
+1. 将jar包拖放至`d2j-jar2dex.bat`上，稍等片刻就会生成转换完成的dex文件，将这个dex文件重命名为classes.dex后放入原来的jar包中，并删除jar包中存放class文件的包。
+2. 进入jar包中的META-INF文件夹中，在MANIFEST.MF中加上这么一行：
+
+    Dex-Location: classes.dex
+
+转换完成。
 
 ## 样例工程
 
