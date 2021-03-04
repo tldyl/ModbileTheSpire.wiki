@@ -19,7 +19,7 @@ ModbileTheSpire只能通过这种方式加载到jar包内的资源。
 
 src目录下需要有一个以你modId为名的包(首字母小写)
 
-在这个包下，需要有一个以你modId为名的类，作为主类
+在这个包下，需要有一个以你modId为名的类，作为主类。
 这个类中需要有一个名为initialize的无参静态方法，在游戏启动时ModbileTheSpire会去调用它。
 
 在工程的resources文件夹下需要有一个名为ModTheSpire.json的文件，内容格式如下：
