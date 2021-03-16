@@ -38,7 +38,7 @@ src目录下需要有一个以你modId为名的包(首字母小写)
     
 ### 项目依赖
 
-需要引用我提供的SlayTheSpire-android.jar，以及libGDX1.9.5
+需要引用我提供的[SlayTheSpire-android.jar](https://github.com/tldyl/ModbileTheSpire/releases/tag/1.0)，以及libGDX1.9.5
 
 pom.xml模板：
 
