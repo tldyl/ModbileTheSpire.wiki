@@ -99,7 +99,11 @@ pom.xml模板：
     EditCharactersSubscriber
     EditKeywordsSubscriber
     EditRelicsSubscriber
+    EditStringsSubscriber
     ModelRenderSubscriber
+    OnCardUseSubscriber
+    PostBattleSubscriber
+    PostCreateStartingDeckSubscriber
     PostEnergyRechargeSubscriber
     PostInitializeSubscriber
     PostRenderSubscriber
@@ -108,11 +112,13 @@ pom.xml模板：
     PreUpdateSubscriber
     RenderSubscriber
     SetUnlocksSubscriber
+    StartGameSubscriber
+    StartActSubscriber
 与pc版相比，这些接口会显得更为重要，因为在安卓的运行环境下，patch是不被允许的，因此mod的局限性会更大，而提供尽可能多的接口可以对这种局限性进行一些补偿。
 
 ## 加载图片(Texture)和文本
 
-安卓版mod加载图片的方式跟在pc版有所区别，`Texture t = new Texture("图片路径")；`这种写法在安卓下是行不通的，需要改写为：`Texture t = AssetLoader.getTexture(modId, "图片路径");`加载jar包中的文本也是同理，用`AssetLoader.getString(modId, "文本路径")`方法即可。
+安卓版mod加载图片的方式跟在pc版有所区别，`Texture t = new Texture("图片路径");`这种写法在安卓下是行不通的，需要改写为：`Texture t = AssetLoader.getTexture(modId, "图片路径");`加载jar包中的文本也是同理，用`AssetLoader.getString(modId, "文本路径");`方法即可。
 
 ## 项目调试(有安卓开发经验的可以忽略此部分，直接在logcat里看就可以了)
 
@@ -120,7 +126,7 @@ pom.xml模板：
 
 错误日志文件位于手机内部存储(或sd卡)根目录下的SpireCrashLog.txt文件中。
 
-## 将打好的jar包转换为安卓可识别的格式(有安卓开发经验的可以忽略此部分，dx工具不香吗)
+## 将打好的jar包转换为安卓可识别的格式(有安卓开发经验的可以忽略此部分，d8工具不香吗)
 需要使用一个工具：dex2jar
 
 请自行搜索并下载
